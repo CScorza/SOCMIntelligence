@@ -177,6 +177,7 @@ dalchecco.it
 | ![YouTube](https://user-images.githubusercontent.com/98583912/207094756-cfeb0d23-6c1d-4522-80e1-f5742684ef1d.gif) | |
 | [🕓 XXLUKE](https://xxluke.de/subscription-history/) | Mostra la cronologia delle iscrizioni pubbliche di un utente YouTube |
 | [📝 GetYouTubeTranscript](https://getyoutubetranscript.com/) | Estrae la trascrizione di un video YouTube con timestamp, per cercare e citare le parole esatte pronunciate |
+| [💬 AI Comment Exporter](https://aicommentexporter.com/youtube-comment-exporter/) | Legge i commenti pubblici di un video YouTube da un link: ricerca e ordinamento, primi 500 commenti gratis, esportazione completa in Excel/CSV/JSON a pagamento (da $2.99) |
 
 ---
 
