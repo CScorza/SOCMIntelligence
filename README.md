@@ -379,6 +379,7 @@ dalchecco.it
 | [Email Search Tool (Aware)](https://www.aware-online.com/osint-tools/e-mail-search-tool/) | - |
 | [Inoitsu](https://www.hotsheet.com/inoitsu/) | - |
 | [Avatar API](https://avatarapi.com/) | - |
+| [UserSearch](https://usersearch.com/) - Ricerca tramite email, username e telefono con dati OSINT premium integrati; accesso completo con account e dati premium a pagamento. | - |
 
 ---
 
