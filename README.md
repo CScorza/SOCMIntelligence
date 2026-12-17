@@ -143,6 +143,7 @@ dalchecco.it
 | [🏷️ Hashtagify](http://hashtagify.me/) | Monitoraggio e trending di hashtag |
 | [📊 IGDataHub](https://igdatahub.com/) | Statistiche di profili pubblici: follower, engagement rate e post migliori |
 | [👁️ iStoryTracker](https://istorytracker.com/) | Visualizza in anonimo le Storie di profili Instagram pubblici tramite username, senza login Instagram |
+| [📊 igtrackr](https://igtrackr.com/) | Analisi di profili Instagram pubblici: engagement rate, post migliori e orari di pubblicazione (richiede un account gratuito, con limiti giornalieri; piano Pro a pagamento) |
 
 ### 🧩 Estensioni Google Chrome per Instagram
 
