@@ -144,6 +144,7 @@ dalchecco.it
 | [📊 IGDataHub](https://igdatahub.com/) | Statistiche di profili pubblici: follower, engagement rate e post migliori |
 | [👁️ iStoryTracker](https://istorytracker.com/) | Visualizza in anonimo le Storie di profili Instagram pubblici tramite username, senza login Instagram |
 | [📊 igtrackr](https://igtrackr.com/) | Analisi di profili Instagram pubblici: engagement rate, post migliori e orari di pubblicazione (richiede un account gratuito, con limiti giornalieri; piano Pro a pagamento) |
+| [👤 ScrapingRabbit Instagram Profile Viewer](https://scrapingrabbit.com/free-tools/instagram-profile-viewer) | Dati pubblici di un profilo Instagram da username o link: follower, seguiti, bio, link e verifica, senza login e senza account |
 
 ### 🧩 Estensioni Google Chrome per Instagram
 
@@ -170,6 +171,7 @@ dalchecco.it
 | [🕵️ Sticktock](https://sticktock.com/) | Navigazione anonima su TikTok |
 | [👤 Tikface](https://www.tikface.com/) | Visualizzazione anonima dei profili TikTok |
 | [📈 TKMetrics](https://tkmetrics.com/) | Statistiche di profili TikTok: visualizzazioni medie ed engagement sui video recenti |
+| [👤 ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) | Dati pubblici di un profilo TikTok: follower, seguiti, like totali, numero di video e bio, senza login e senza account |
 
 ## 📺 YouTube OSINT Tool
 
@@ -179,6 +181,7 @@ dalchecco.it
 | [🕓 XXLUKE](https://xxluke.de/subscription-history/) | Mostra la cronologia delle iscrizioni pubbliche di un utente YouTube |
 | [📝 GetYouTubeTranscript](https://getyoutubetranscript.com/) | Estrae la trascrizione di un video YouTube con timestamp, per cercare e citare le parole esatte pronunciate |
 | [💬 AI Comment Exporter](https://aicommentexporter.com/youtube-comment-exporter/) | Legge i commenti pubblici di un video YouTube da un link: ricerca e ordinamento, primi 500 commenti gratis, esportazione completa in Excel/CSV/JSON a pagamento (da $2.99) |
+| [💬 ScrapingRabbit YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) | Legge i commenti principali di un video YouTube da un link, con autore, data, like e numero di risposte, senza account |
 
 ---
 
