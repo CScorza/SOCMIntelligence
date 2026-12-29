@@ -275,6 +275,15 @@ dalchecco.it
 
 ---
 
+## 🎮 Steam OSINT Tools
+
+| 🔗 **Tool** | 📝 **Descrizione** |
+|:------------|:------------------|
+| [🆔 STEAMID I/O](https://steamid.io/) | Ricerca e conversione di steamID, steamID3, steamID64 e customURL |
+| [👥 Steam Games in Common](https://steamvaults.org/tools/steam-games-in-common) | Confronta le librerie pubbliche di 2-8 profili Steam e mostra i giochi in comune, senza login e senza account |
+
+---
+
 ## 🧠 Google Dork OSINT Techniques
 
 | 🌐 **Logo** | 🔎 **Google Dorking per Ricerca Profili** |
